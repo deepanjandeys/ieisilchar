@@ -1,0 +1,7 @@
+
+	IEI Silchar Database Details
+	-------------------------------------------
+	Database: 	ieisilchardb
+	User:		ieiuser
+	Password: 	ieiixs@user25
+	Hostname / IP: 	softcelltechnology.in
